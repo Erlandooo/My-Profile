@@ -1,0 +1,25 @@
+/* Muncul dari bawah saat load */
+@keyframes mainAppear {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.main-appear {
+    animation: mainAppear 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Animasi piringan hitam berputar pelan */
+@keyframes discRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.disc-animation {
+    animation: discRotate 5s linear infinite;
+    color: #334155;
+}
+
+/* Efek tombol saat diklik */
+.btn-box:active {
+    transform: scale(0.95);
+}
